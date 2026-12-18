@@ -6,68 +6,146 @@
 <title>NYAU Meals</title>
 
 <style>
-body{
+*{
     margin:0;
-    font-family:Arial,sans-serif;
-    background:#fff7ef;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:linear-gradient(180deg,#FFF8EE,#FFE4C4,#FFB347);
     display:flex;
     justify-content:center;
     align-items:center;
     min-height:100vh;
+    padding:20px;
 }
+
 .card{
-    width:360px;
+    width:100%;
+    max-width:420px;
     background:#fff;
-    border-radius:20px;
-    padding:25px;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+}
+
+.header{
+    padding:35px 25px;
     text-align:center;
-    box-shadow:0 10px 30px rgba(0,0,0,.15);
 }
-img{
-    width:120px;
+
+.logo{
+    width:100px;
+    height:100px;
     border-radius:50%;
+    object-fit:cover;
+    background:#fff;
+    padding:8px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
 }
+
 h1{
-    color:#f79316;
-    margin-bottom:5px;
+    margin-top:18px;
+    font-size:34px;
+    color:#222;
 }
-p{
-    color:#555;
-}
-a{
-    display:block;
-    margin:12px 0;
-    padding:14px;
-    background:#f79316;
-    color:white;
-    text-decoration:none;
-    border-radius:12px;
+
+.tagline{
+    margin-top:8px;
+    color:#666;
+    font-size:16px;
     font-weight:bold;
 }
+
+.hero{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.buttons{
+    padding:25px;
+}
+
+.btn{
+    display:block;
+    text-decoration:none;
+    text-align:center;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:15px;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    transition:.2s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.menu{background:#ff8c00;}
+.shopee{background:#ee4d2d;}
+.wa{background:#25D366;}
+.ig{background:#C13584;}
+
 .footer{
-    margin-top:20px;
-    color:#888;
+    text-align:center;
     font-size:13px;
+    color:#666;
+    padding:0 20px 25px;
+    line-height:1.6;
 }
 </style>
-</head>
 
+</head>
 <body>
 
 <div class="card">
 
-<img src="https://via.placeholder.com/120" alt="NYAU">
+<div class="header">
+
+<img class="logo" src="LOGO_NYAU.png">
 
 <h1>NYAU MEALS</h1>
 
-<p>Rice Box & Meals</p>
+<div class="tagline">
+Renyahnya Pas, Harganya Pas.
+</div>
 
-<a href="https://wa.me/628xxxxxxxxxx">Order via WhatsApp</a>
+</div>
 
-<a href="https://instagram.com/nyaumeals">Instagram</a>
+<img class="hero" src="FOTO_CHICKEN_KATSU.jpg">
+
+<div class="buttons">
+
+<a class="btn menu"
+href="https://drive.google.com/drive/folders/1oLd_FBHk7ZFgas2NhBRIZo9XMqEB4k4L?usp=sharing">
+Lihat Menu
+</a>
+
+<a class="btn shopee"
+href="https://shopee.co.id/universal-link/now-food/shop/24403794?deep_and_deferred=1&shareChannel=copy_link">
+Pesan via ShopeeFood
+</a>
+
+<a class="btn wa"
+href="https://wa.me/62881080064800">
+Pesan via WhatsApp
+</a>
+
+<a class="btn ig"
+href="https://www.instagram.com/nyaufnb">
+Instagram
+</a>
+
+</div>
 
 <div class="footer">
-Made with ❤️ by NYAU Meals
+Kami menerima kritik dan saran.<br>
+Silakan hubungi kami melalui media yang tersedia di atas.
 </div>
 
 </div>
